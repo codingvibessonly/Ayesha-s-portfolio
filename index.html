@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayesha's Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      color: #fff;
+      background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600') no-repeat center center/cover;
+      animation: bgChange 15s infinite;
+      transition: background-image 1s ease-in-out;
+    }
+
+    @keyframes bgChange {
+      0%   { background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600'); }
+      25%  { background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?w=1600'); }
+      50%  { background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600'); }
+      75%  { background-image: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?w=1600'); }
+      100% { background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600'); }
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      font-size: 55px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 4px solid #00ffcc;
+      width: 0;
+      animation: typing 4s steps(25, end) forwards, blink 0.8s infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent }
+    }
+
+    header p {
+      font-size: 20px;
+      color: #ddd;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 2s ease forwards;
+      animation-delay: 4.5s;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      background: rgba(0,0,0,0.6);
+      margin: 20px;
+      border-radius: 15px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 2s ease forwards;
+    }
+
+    section:nth-of-type(1) { animation-delay: 1s; }
+    section:nth-of-type(2) { animation-delay: 2s; }
+    section:nth-of-type(3) { animation-delay: 3s; }
+    section:nth-of-type(4) { animation-delay: 4s; }
+
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: #00ffcc;
+      margin: 10px auto 0;
+      border-radius: 5px;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Skills */
+    .skills ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      list-style: none;
+    }
+
+    .skills li {
+      padding: 12px 25px;
+      border: 2px solid #00ffcc;
+      border-radius: 30px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .skills li:hover {
+      background: #00ffcc;
+      color: #000;
+      transform: scale(1.1);
+    }
+
+    /* Projects */
+    .projects {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      scroll-snap-type: x mandatory;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      flex: 0 0 300px;
+      transition: transform 0.3s, background 0.3s;
+      scroll-snap-align: start;
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project-card:hover {
+      background: rgba(0,255,204,0.2);
+      transform: scale(1.05);
+    }
+
+    /* Contact Form */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    form input[type="submit"] {
+      background: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form input[type="submit"]:hover {
+      background: #00b894;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.7);
+      margin-top: 20px;
+    }
+
+    footer a {
+      color: #00ffcc;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Ayesha's Portfolio</h1>
+    <p>Web Developer | Designer | Learner</p>
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <p style="text-align:center; font-size:18px;">Hello! I am Ayesha, a passionate learner exploring the world of web development. 
+      I enjoy building beautiful websites and sharing knowledge with others.</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Bootstrap</li>
+      <li>Communication</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=11" alt="Portfolio Website">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website built with HTML, CSS and animations.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=12" alt="Cafe Website">
+        <h3>Cafe Website</h3>
+        <p>A responsive cafe website designed with Bootstrap.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=13" alt="E-commerce">
+        <h3>E-commerce Website</h3>
+        <p>An online shopping demo using Tailwind CSS.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=14" alt="Headphones Project">
+        <h3>Headphones Store</h3>
+        <p>A landing page project for premium headphones.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=15" alt="Task Management">
+        <h3>Task Management App</h3>
+        <p>A task management tool with interactive UI.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=16" alt="AirPods Project">
+        <h3>AirPods Website</h3>
+        <p>A stylish showcase project for AirPods.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://picsum.photos/300/200?random=17" alt="Blog Website">
+        <h3>Blog Website</h3>
+        <p>A blogging platform design using responsive web techniques.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <input type="submit" value="Send">
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ayesha's Portfolio | Follow me on 
+      <a href="https://www.instagram.com/codingvibes.only" target="_blank">Instagram</a>
+    </p>
+  </footer>
+
+</body>
+</html>
